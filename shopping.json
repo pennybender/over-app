@@ -1,9 +1,9 @@
 {
  "app": "life-shopping",
  "version": 2,
- "updated": "2026-11-25",
- "week": "Wed 25 Nov to Tue 1 Dec 2026",
- "note": "Perry's staples. 1 of 10 prices checked so far; the weekly Wednesday check confirms the rest. Norco natural may only be stocked at Coles.",
+ "updated": "2026-12-16",
+ "week": "Wed 16 Dec to Tue 22 Dec 2026",
+ "note": "0 of 10 prices checked this week: Woolworths online is down after a cyber attack, so last known prices are kept.",
  "prices": [
   {
    "id": "milk",
@@ -59,7 +59,7 @@
    "size": "200g",
    "price": 9.0,
    "deal": null,
-   "checked": true,
+   "checked": false,
    "url": "https://www.grocerize.com.au/product/7795840942163/harris-coffee-ground-smooth-200g",
    "pantry": false,
    "aliases": []
